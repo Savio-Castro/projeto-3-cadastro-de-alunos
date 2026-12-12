@@ -1,0 +1,14 @@
+C:\Users\savio\OneDrive\Área de Trabalho\Projeto 3 cadastro de alunos\cadastroAluno\bin\Debug\net10.0\cadastroAluno.exe
+C:\Users\savio\OneDrive\Área de Trabalho\Projeto 3 cadastro de alunos\cadastroAluno\bin\Debug\net10.0\cadastroAluno.deps.json
+C:\Users\savio\OneDrive\Área de Trabalho\Projeto 3 cadastro de alunos\cadastroAluno\bin\Debug\net10.0\cadastroAluno.runtimeconfig.json
+C:\Users\savio\OneDrive\Área de Trabalho\Projeto 3 cadastro de alunos\cadastroAluno\bin\Debug\net10.0\cadastroAluno.dll
+C:\Users\savio\OneDrive\Área de Trabalho\Projeto 3 cadastro de alunos\cadastroAluno\bin\Debug\net10.0\cadastroAluno.pdb
+C:\Users\savio\OneDrive\Área de Trabalho\Projeto 3 cadastro de alunos\cadastroAluno\obj\Debug\net10.0\cadastroAluno.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\savio\OneDrive\Área de Trabalho\Projeto 3 cadastro de alunos\cadastroAluno\obj\Debug\net10.0\cadastroAluno.AssemblyInfoInputs.cache
+C:\Users\savio\OneDrive\Área de Trabalho\Projeto 3 cadastro de alunos\cadastroAluno\obj\Debug\net10.0\cadastroAluno.AssemblyInfo.cs
+C:\Users\savio\OneDrive\Área de Trabalho\Projeto 3 cadastro de alunos\cadastroAluno\obj\Debug\net10.0\cadastroAluno.csproj.CoreCompileInputs.cache
+C:\Users\savio\OneDrive\Área de Trabalho\Projeto 3 cadastro de alunos\cadastroAluno\obj\Debug\net10.0\cadastroAluno.dll
+C:\Users\savio\OneDrive\Área de Trabalho\Projeto 3 cadastro de alunos\cadastroAluno\obj\Debug\net10.0\refint\cadastroAluno.dll
+C:\Users\savio\OneDrive\Área de Trabalho\Projeto 3 cadastro de alunos\cadastroAluno\obj\Debug\net10.0\cadastroAluno.pdb
+C:\Users\savio\OneDrive\Área de Trabalho\Projeto 3 cadastro de alunos\cadastroAluno\obj\Debug\net10.0\cadastroAluno.genruntimeconfig.cache
+C:\Users\savio\OneDrive\Área de Trabalho\Projeto 3 cadastro de alunos\cadastroAluno\obj\Debug\net10.0\ref\cadastroAluno.dll
